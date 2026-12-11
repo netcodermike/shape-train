@@ -1,0 +1,31 @@
+name: Verify project
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check game.js
+      - name: Verify the offline narration
+        run: |
+          python - <<'PY'
+          import pathlib, wave
+          clips = pathlib.Path('audio').glob('*.wav')
+          expected = set('welcome next circle square triangle try match done outdoors'.split())
+          for path in clips:
+              expected.remove(path.stem)
+              with wave.open(str(path)) as audio:
+                  assert audio.getnchannels() == 1 and audio.getsampwidth() == 2
+                  assert audio.getframerate() == 22050 and audio.getnframes() > 10000
+          assert not expected, f'Missing clips: {expected}'
+          PY
