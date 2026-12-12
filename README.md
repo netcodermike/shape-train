@@ -8,6 +8,8 @@ Open [index.html](index.html) in a browser. Unzip the whole folder if you downlo
 
 Tap **Listen** for the spoken prompt. Point to the shape and let the child pick a train car. The first two turns offer two choices. Later turns add a triangle and change the size or angle of the shape. A missed match keeps the same turn open, and two missed taps outline the matching car. After five matches, the game stops and suggests finding a shape in the room with a grown-up.
 
+The grown-up menu can start a fresh **two-shape round** for practice with just circles and squares. Replay keeps that mode until a grown-up starts a mixed round. When automatic sound is off, **Listen** can still play the current prompt once.
+
 ## Why shape matching
 
 - Head Start’s geometry progression describes recognizing circles and squares, sometimes triangles, between 36 and 48 months. With adult help, children at this age can begin matching shapes across differences in size and orientation. [Head Start Early Learning Outcomes Framework, P-MATH 9](https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf#page=64)
